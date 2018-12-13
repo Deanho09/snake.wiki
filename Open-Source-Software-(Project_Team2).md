@@ -6,8 +6,7 @@
 
 ## content 
 ### 1.  [Motivation](https://github.com/Deanho09/snake/wiki/Motivation) 
-### 2.  popularity  
-### 3.  contribution  
-### 4.  plan & direction 
-### 5.  original version implementation
-### 6.  improved version implementation
+### 2.  popularity & contribution 
+### 3.  plan & direction 
+### 4.  original version implementation
+### 5.  improved version implementation
