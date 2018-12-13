@@ -7,6 +7,6 @@
 ## content 
 ### 1.  [Motivation](https://github.com/Deanho09/snake/wiki/Motivation) 
 ### 2.  [Popularity-&-Contribution](https://github.com/Deanho09/snake/wiki/Popularity-&-Contribution) 
-### 3.  plan & direction 
+### 3.  [Plan-&-Direction](https://github.com/Deanho09/snake/wiki/Plan-&-Direction)
 ### 4.  original version implementation
 ### 5.  improved version implementation
