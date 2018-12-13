@@ -1,8 +1,8 @@
 # Fancy Snake Game 
 
 ## Contributor
-* Kim Ho Yeoung (Github Account:Deanho09) 
-* Do Yeong Seok (Github Account:do0911) 
+* Kim Ho Yeoung (Github Account: Deanho09) 
+* Do Yeong Seok (Github Account: do0911) 
 
 ## content 
 ### 1. motivation 
