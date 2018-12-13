@@ -5,7 +5,7 @@
 * Do Yeong Seok (Github Account: do0911) 
 
 ## content 
-### 1. motivation 
+### 1. [Motivation](https://github.com/Deanho09/snake/wiki/Motivation) 
 ### 2. popularity  
 ### 3. contribution  
 ### 4. plan & direction 
