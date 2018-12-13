@@ -1,7 +1,7 @@
 # Plan & Direction
 
 
-## 1. Hard to use moving key -> Simple key (a-left , s-down , d-right , w-up ).
+## 1. Hard to use moving key -> Simple key ### (a-left , s-down , d-right , w-up).
 
 ## 2. Snake is too slow -> Change Faster .
 
