@@ -4,7 +4,7 @@
 ## 1. Hard to use moving key -> Simple key 
 (a-left , s-down , d-right , w-up).
 
-## 2. Snake is too slow -> Change Faster .
+## 2. Snake was too slow -> Change Faster .
 
 ## 3. Simple and Boring -> Make more obstacles.
 
